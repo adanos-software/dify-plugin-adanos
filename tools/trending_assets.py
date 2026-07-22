@@ -3,10 +3,10 @@ from typing import Any
 
 from dify_plugin.entities.tool import ToolInvokeMessage
 
-from tools.base import AdanosTool
+from tools import base
 
 
-class TrendingAssetsTool(AdanosTool):
+class TrendingAssetsTool(base.AdanosTool):
     def _invoke(self, tool_parameters: dict[str, Any]) -> Generator[ToolInvokeMessage, None, None]:
         yield from self._invoke_client(
             lambda client: client.get_trending(

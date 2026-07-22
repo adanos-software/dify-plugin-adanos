@@ -2,10 +2,33 @@ from unittest.mock import Mock
 
 import pytest
 import requests
+from dify_plugin import Tool
+from dify_plugin.core.utils.class_loader import load_single_subclass_from_source
 
 from tools.client import AdanosClient, AdanosError, build_window
 
 TEST_CREDENTIAL = "x" * 8
+
+
+@pytest.mark.parametrize(
+    ("script_path", "class_name"),
+    [
+        ("tools/crypto_sentiment.py", "CryptoSentimentTool"),
+        ("tools/market_sentiment.py", "MarketSentimentTool"),
+        ("tools/stock_sentiment.py", "StockSentimentTool"),
+        ("tools/trending_assets.py", "TrendingAssetsTool"),
+    ],
+)
+def test_dify_loader_finds_one_tool_subclass(
+    script_path: str, class_name: str
+) -> None:
+    tool_class = load_single_subclass_from_source(
+        module_name=f"test_{class_name}",
+        script_path=script_path,
+        parent_type=Tool,
+    )
+
+    assert tool_class.__name__ == class_name
 
 
 def response(*, status: int = 200, payload: object | None = None) -> Mock:
