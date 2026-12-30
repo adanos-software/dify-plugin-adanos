@@ -1,7 +1,7 @@
 # Adanos Market Sentiment for Dify
 
 Read-only Dify tools for stock and crypto market sentiment from
-[Adanos](https://adanos.org/). The plugin exposes structured JSON that agents,
+[Adanos](https://adanos.com/). The plugin exposes structured JSON that agents,
 chatflows, and workflows can use as research context.
 
 ## Tools
@@ -16,7 +16,7 @@ provide investment advice.
 
 ## Setup
 
-1. Create an API key at [adanos.org/register](https://adanos.org/register).
+1. Create an API key at [adanos.com/register](https://adanos.com/register).
 2. Install this plugin from the Dify Marketplace.
 3. Open **Tools > Adanos Market Sentiment > Authorize**.
 4. Enter your `sk_live_...` API key.

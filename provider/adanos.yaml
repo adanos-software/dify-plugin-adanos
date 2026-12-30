@@ -18,7 +18,7 @@ credentials_for_provider:
       en_US: sk_live_...
     help:
       en_US: Create an Adanos API key. Usage is charged against your own plan and quota.
-    url: https://adanos.org/register
+    url: https://adanos.com/register
 tools:
   - tools/stock_sentiment.yaml
   - tools/crypto_sentiment.yaml
