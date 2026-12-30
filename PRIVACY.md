@@ -10,9 +10,9 @@ date boundaries.
 The plugin does not collect, sell, persist, or log API keys, tool parameters, or
 API responses. Dify and Adanos may process requests according to their own
 deployment and service policies. Refer to the
-[Adanos privacy policy](https://adanos.org/privacy) for the hosted API.
+[Adanos privacy policy](https://adanos.com/privacy) for the hosted API.
 
 The plugin calls only the fixed Adanos HTTPS API and does not execute code,
 write files, place trades, or contact user-provided URLs.
 
-Questions can be sent to support@adanos.org.
+Questions can be sent to support@adanos.com.
